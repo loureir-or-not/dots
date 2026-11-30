@@ -7,7 +7,7 @@
 ;;; Code:
 (defun my/load-theme ()
   "Load my theme."
-  (load-theme 'dracula :no-confirm))
+  (load-theme 'tokyo-night :no-confirm))
 
 (defun my/after-load-prog-mode ()
   "Set some things up after loading `prog-mode`."
@@ -39,8 +39,9 @@
   :custom
   (which-key-mode t))
 
-(use-package dracula-theme
-  :ensure t
+(use-package tokyo-night
+  :vc (tokyo-night :url "https://github.com/bbatsov/tokyo-night-emacs"
+                   :rev :newest)
   :hook (window-setup-hook . my/load-theme))
 
 (use-package cc-mode
@@ -117,10 +118,11 @@
  '(mail-specify-envelope-from t)
  '(message-sendmail-envelope-from 'header)
  '(package-selected-packages
-   '(catppuccin-theme citar dirvish envrc go-mode magit markdown-mode web-mode yaml-mode
+   '(catppuccin-theme citar dirvish envrc go-mode magit markdown-mode tokyo-night web-mode yaml-mode
                       yasnippet-snippets))
  '(package-vc-selected-packages
-   '((citeproc :url "https://github.com/andras-simonyi/citeproc-el.git")
+   '((tokyo-night :url "https://github.com/bbatsov/tokyo-night-emacs")
+     (citeproc :url "https://github.com/andras-simonyi/citeproc-el.git")
      (citar :url "https://github.com/emacs-citar/citar.git")
      (catppuccin-theme :url "https://github.com/catppuccin/emacs.git")))
  '(send-mail-function 'sendmail-send-it)
