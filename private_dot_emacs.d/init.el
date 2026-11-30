@@ -118,13 +118,11 @@
  '(mail-specify-envelope-from t)
  '(message-sendmail-envelope-from 'header)
  '(package-selected-packages
-   '(catppuccin-theme citar dirvish envrc go-mode magit markdown-mode tokyo-night web-mode yaml-mode
-                      yasnippet-snippets))
+   '(citar dirvish envrc go-mode magit markdown-mode tokyo-night web-mode yaml-mode yasnippet-snippets))
  '(package-vc-selected-packages
    '((tokyo-night :url "https://github.com/bbatsov/tokyo-night-emacs")
      (citeproc :url "https://github.com/andras-simonyi/citeproc-el.git")
-     (citar :url "https://github.com/emacs-citar/citar.git")
-     (catppuccin-theme :url "https://github.com/catppuccin/emacs.git")))
+     (citar :url "https://github.com/emacs-citar/citar.git")))
  '(send-mail-function 'sendmail-send-it)
  '(sendmail-program "/usr/bin/msmtp"))
 (custom-set-faces
